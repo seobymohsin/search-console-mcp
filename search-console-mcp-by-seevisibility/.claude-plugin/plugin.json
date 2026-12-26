@@ -1,7 +1,7 @@
 {
   "name": "search-console-mcp-by-seevisibility",
   "displayName": "Search Console MCP by See Visibility",
-  "version": "1.3.5",
+  "version": "1.3.6",
   "description": "Free Google Search Console MCP (GSC MCP) for Claude: top queries and pages, pages losing clicks, quick wins, AI Overview and AI Mode clicks, indexing issues and ready-made SEO reports. Free sign-in required.",
   "author": {
     "name": "See Visibility",

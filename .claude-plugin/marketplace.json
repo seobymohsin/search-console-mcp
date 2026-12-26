@@ -1,0 +1,16 @@
+{
+  "name": "seevisibility",
+  "description": "See Visibility plugins for Claude: Google Search Console and AI search insights.",
+  "owner": {
+    "name": "See Visibility",
+    "url": "https://seevisibility.com"
+  },
+  "plugins": [
+    {
+      "name": "seevisibility",
+      "source": "./seevisibility",
+      "description": "Free Google Search Console connector plus SEO audit, traffic drop, quick wins, AI Overviews and indexing skills.",
+      "category": "marketing"
+    }
+  ]
+}

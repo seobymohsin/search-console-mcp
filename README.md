@@ -102,6 +102,13 @@ Read the [privacy policy](https://seevisibility.com/privacy) and [terms](https:/
 **Why are the last few days missing?**
 Google's newest data is not final, so 30-day reports end three days ago.
 
+## Troubleshooting
+
+- **Sign-in fails or expires:** remove the server and add it again, or run `/mcp` in Claude Code and sign in.
+- **No sites or no data:** connect Google Search Console to your See Visibility account and check that the property is verified.
+- **A tool returns an error:** read the message, then try again. Google limits how many URLs can be inspected per day.
+- **Still stuck:** email support@seevisibility.com.
+
 ---
 
 Google Search Console is a trademark of Google LLC. This project is not affiliated with or endorsed by Google.

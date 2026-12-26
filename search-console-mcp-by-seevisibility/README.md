@@ -41,7 +41,7 @@ claude plugin marketplace add seobymohsin/search-console-mcp
 claude plugin install search-console-mcp-by-seevisibility@search-console-mcp
 ```
 
-Then run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:search-console` and sign in.
+Then run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:seevisibility-search-console` and sign in.
 
 **Claude (web, desktop, Cowork)**: add it from the Claude directory, or add a custom connector with the URL `https://mcp.seevisibility.com/mcp` (Settings, Connectors, Add custom connector).
 

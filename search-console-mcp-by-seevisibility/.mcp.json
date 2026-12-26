@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "search-console": {
+    "seevisibility-search-console": {
       "type": "http",
       "url": "https://mcp.seevisibility.com/mcp"
     }

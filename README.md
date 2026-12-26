@@ -28,12 +28,12 @@ claude plugin marketplace add seobymohsin/search-console-mcp
 claude plugin install search-console-mcp-by-seevisibility@search-console-mcp
 ```
 
-Run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:search-console`, sign in, then type `/search-console`.
+Run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:seevisibility-search-console`, sign in, then type `/search-console`.
 
 ### Claude Code, MCP server only
 
 ```
-claude mcp add --transport http search-console https://mcp.seevisibility.com/mcp
+claude mcp add --transport http seevisibility-search-console https://mcp.seevisibility.com/mcp
 ```
 
 ### Claude on web and desktop

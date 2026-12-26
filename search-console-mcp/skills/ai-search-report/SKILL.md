@@ -6,7 +6,7 @@ argument-hint: "[site] [days]"
 
 # Google AI Overviews and AI Mode report
 
-Use the See Visibility Search Console tools. Arguments: $ARGUMENTS.
+Use the Search Console MCP tools. Arguments: $ARGUMENTS.
 
 Facts to keep straight: Google reports AI feature numbers from 2026-05-18 on. They cover AI Overviews and AI Mode (surface `web`), Lens and Circle to Search answers (`webMultimodal`) and Discover's AI features (`discover`). There are no queries and no positions for AI features, only pages, countries, devices and dates.
 

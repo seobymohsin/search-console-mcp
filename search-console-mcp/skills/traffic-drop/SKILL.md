@@ -6,7 +6,7 @@ argument-hint: "[site] [when it started]"
 
 # Traffic drop investigation
 
-Use the See Visibility Search Console tools. Arguments: $ARGUMENTS.
+Use the Search Console MCP tools. Arguments: $ARGUMENTS.
 
 1. **Size the drop.** `get_performance_summary` with `include_daily: true` over a window that covers the drop (ask when it started if unclear; default last 28 days vs previous). Find the day the line breaks. Also compare year over year (`compare: "year"`) to rule out seasonality.
 2. **Locate it.** `compare_periods` by `page`, then by `query`, `device` and `country` (direction `losers`). Is the loss concentrated (a few pages, one country, mobile only) or site-wide?

@@ -6,13 +6,13 @@ argument-hint: "[site or domain] [days]"
 
 # SEO audit from Search Console
 
-You have the See Visibility Search Console tools (`list_sites`, `get_performance_summary`, `get_top_queries`, `get_top_pages`, `compare_periods`, `find_declining_pages`, `find_quick_wins`, `get_ai_search_performance`, `get_indexing_issues`, `inspect_url`, `query_search_analytics`). If they are missing, tell the person to connect the See Visibility connector (https://mcp.seevisibility.com/mcp) and stop.
+You have the Search Console MCP tools (`list_sites`, `get_performance_summary`, `get_top_queries`, `get_top_pages`, `compare_periods`, `find_declining_pages`, `find_quick_wins`, `get_ai_search_performance`, `get_indexing_issues`, `inspect_url`, `query_search_analytics`). If they are missing, tell the person to connect the Search Console MCP connector (https://mcp.seevisibility.com/mcp) and stop.
 
 Arguments: $ARGUMENTS (a site and optionally a window in days; default 28 days).
 
 ## Steps
 
-1. **Pick the site.** If no site was given and `list_sites` returns more than one connected site, ask which one. If none is connected, explain how to connect Search Console in See Visibility (Settings, Integrations, Connect with Google) and stop.
+1. **Pick the site.** If no site was given and `list_sites` returns more than one connected site, ask which one. If none is connected, explain how to connect Search Console at seevisibility.com (Settings, Integrations, Connect with Google) and stop.
 2. **Gather data** (run independent calls together):
    - `get_performance_summary` with `include_daily: true` (vs previous period), and again with `compare: "year"` when the site has a year of data.
    - `get_performance_summary` with `branded: "non_branded"` to see organic demand without brand searches (skip if it errors about brand terms).

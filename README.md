@@ -1,10 +1,10 @@
 # Free Google Search Console MCP Server for Claude, Claude Code and ChatGPT
 
-**Search Console MCP by [See Visibility](https://seevisibility.com)** connects your Google Search Console (GSC)
+**Search Console MCP** connects your Google Search Console (GSC)
 data to your AI assistant. Ask a plain question such as "which pages lost traffic this month?" and get an answer
 from your own clicks, impressions, positions and indexing data.
 
-- **Free** with a [See Visibility account](https://seevisibility.com/sign-up)
+- **Free:** create a sign-in at [seevisibility.com](https://seevisibility.com/sign-up), the service that runs this MCP server
 - **Read-only:** it cannot change anything in Google Search Console
 - **Hosted:** no Google Cloud project, API key or local server to set up
 - **Server URL:** `https://mcp.seevisibility.com/mcp` (sign in with OAuth)
@@ -25,10 +25,10 @@ search performance, so you no longer export spreadsheets and paste them into a c
 
 ```
 claude plugin marketplace add seobymohsin/search-console-mcp
-claude plugin install seevisibility@seevisibility
+claude plugin install search-console-mcp@search-console-mcp
 ```
 
-Run `/mcp`, pick `plugin:seevisibility:search-console`, sign in, then type `/search-console`.
+Run `/mcp`, pick `plugin:search-console-mcp:search-console`, sign in, then type `/search-console`.
 
 ### Claude Code, MCP server only
 
@@ -87,16 +87,16 @@ AI Overviews and AI Mode reporting, and indexing checks.
 ## FAQ
 
 **Is this Google Search Console MCP free?**
-Yes. It is free with a See Visibility account.
+Yes. You need a free account at seevisibility.com, which hosts the server.
 
 **Do I need a Google API key?**
-No. You sign in with Google inside See Visibility.
+No. You connect Google with one sign-in on seevisibility.com.
 
 **Can it change my site or Search Console settings?**
 No. It only reads data.
 
 **Where does my data go?**
-See Visibility imports your Search Console data into your account, and your AI app receives the results you ask for.
+The hosted service (See Visibility) imports your Search Console data into your account, and your AI app receives the results you ask for.
 Read the [privacy policy](https://seevisibility.com/privacy) and [terms](https://seevisibility.com/terms).
 
 **Why are the last few days missing?**

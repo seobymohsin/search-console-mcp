@@ -1,4 +1,4 @@
-# Free Google Search Console MCP by See Visibility
+# Free Google Search Console MCP
 
 Your Google Search Console data inside Claude, free with a See Visibility account.
 
@@ -21,11 +21,11 @@ Your Google Search Console data inside Claude, free with a See Visibility accoun
 **Skills** (run them by name or just ask):
 
 - `/search-console` ready-made 30-day reports: `top-pages`, `errors` (including noindex), `lost`, `gained`, `impressions`, `low-clicks`
-- `/seevisibility:seo-audit` full SEO health check
-- `/seevisibility:traffic-drop` why traffic fell
-- `/seevisibility:quick-wins` what to optimise next
-- `/seevisibility:ai-search-report` AI Overviews and AI Mode report
-- `/seevisibility:indexing-check` indexing problems and fixes
+- `/search-console-mcp:seo-audit` full SEO health check
+- `/search-console-mcp:traffic-drop` why traffic fell
+- `/search-console-mcp:quick-wins` what to optimise next
+- `/search-console-mcp:ai-search-report` AI Overviews and AI Mode report
+- `/search-console-mcp:indexing-check` indexing problems and fixes
 
 ## Before you start
 
@@ -38,10 +38,10 @@ Your Google Search Console data inside Claude, free with a See Visibility accoun
 
 ```
 claude plugin marketplace add seobymohsin/search-console-mcp
-claude plugin install seevisibility@seevisibility
+claude plugin install search-console-mcp@search-console-mcp
 ```
 
-Then run `/mcp`, pick `plugin:seevisibility:search-console` and sign in.
+Then run `/mcp`, pick `plugin:search-console-mcp:search-console` and sign in.
 
 **Claude (web, desktop, Cowork)**: add it from the Claude directory, or add a custom connector with the URL `https://mcp.seevisibility.com/mcp` (Settings, Connectors, Add custom connector).
 

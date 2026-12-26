@@ -6,13 +6,13 @@ argument-hint: "[top-pages | errors | lost | gained | impressions | low-clicks] 
 
 # Search Console reports
 
-Use the See Visibility Search Console tools. Arguments: $ARGUMENTS (a report name, then an optional site).
+Use the Search Console MCP tools. Arguments: $ARGUMENTS (a report name, then an optional site).
 
-If the tools are missing, tell the person to run `/mcp` (Claude Code) or connect the See Visibility connector (https://mcp.seevisibility.com/mcp), sign in, and try again. Stop there.
+If the tools are missing, tell the person to run `/mcp` (Claude Code) or connect the Search Console MCP connector (https://mcp.seevisibility.com/mcp), sign in, and try again. Stop there.
 
 ## Pick the site
 
-If no site was given and `list_sites` shows more than one connected site, ask which one. If none is connected, say: add your site in See Visibility, then Settings, Integrations, Connect with Google. Stop there.
+If no site was given and `list_sites` shows more than one connected site, ask which one. If none is connected, say: add your site at seevisibility.com, then Settings, Integrations, Connect with Google. Stop there.
 
 ## Pick the report
 
@@ -32,7 +32,7 @@ A plain request such as "which pages dropped?" counts as naming the report.
 Pass `site` to every call. "Last 30 days" means `days: 30`, which ends 3 days ago because newer Google data is not final.
 
 - **top-pages**: `get_top_pages` with `days: 30`, `sort_by: "clicks"`, `limit: 20`.
-- **errors**: `get_indexing_issues` with `limit: 200`. Show the count for each reason, then the affected pages, with noindex, robots.txt, 404 and canonical problems first. If there is no inspection data yet, say that See Visibility checks pages daily and offer to check specific URLs now with `inspect_url` (it has a daily limit). Never report "no errors" when nothing has been inspected.
+- **errors**: `get_indexing_issues` with `limit: 200`. Show the count for each reason, then the affected pages, with noindex, robots.txt, 404 and canonical problems first. If there is no inspection data yet, say that Search Console MCP checks pages daily and offer to check specific URLs now with `inspect_url` (it has a daily limit). Never report "no errors" when nothing has been inspected.
 - **lost**: `find_declining_pages` with `days: 30`, `limit: 20`. Include the searches behind the biggest drops.
 - **gained**: `compare_periods` with `days: 30`, `dimension: "page"`, `direction: "gainers"`, `limit: 20`.
 - **impressions**: `get_top_pages` with `days: 30`, `sort_by: "impressions"`, `limit: 20`.

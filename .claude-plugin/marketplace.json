@@ -1,15 +1,15 @@
 {
-  "name": "seevisibility",
-  "description": "Free Google Search Console MCP plugin by See Visibility.",
+  "name": "search-console-mcp",
+  "description": "Free Google Search Console MCP plugin.",
   "owner": {
     "name": "See Visibility",
     "url": "https://seevisibility.com"
   },
   "plugins": [
     {
-      "name": "seevisibility",
-      "source": "./seevisibility",
-      "description": "Free Google Search Console connector plus SEO audit, traffic drop, quick wins, AI Overviews and indexing skills.",
+      "name": "search-console-mcp",
+      "source": "./search-console-mcp",
+      "description": "Free Google Search Console MCP with SEO audit, traffic drop, quick wins, AI Overviews and indexing skills.",
       "category": "marketing"
     }
   ]

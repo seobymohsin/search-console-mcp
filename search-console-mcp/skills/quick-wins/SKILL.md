@@ -6,7 +6,7 @@ argument-hint: "[site] [number of items]"
 
 # SEO quick wins
 
-Use the See Visibility Search Console tools. Arguments: $ARGUMENTS (default 10 items).
+Use the Search Console MCP tools. Arguments: $ARGUMENTS (default 10 items).
 
 1. `find_quick_wins` for the last 28 days (add `branded: "non_branded"` if brand terms are set, so brand searches don't crowd the list).
 2. For striking-distance rows, group by page: one page often ranks 4 to 20 for several related searches, and one refresh helps them all. Use `get_top_queries` with `page_contains` for that page to see its full query set.

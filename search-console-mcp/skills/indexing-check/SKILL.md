@@ -6,7 +6,7 @@ argument-hint: "[site or URL]"
 
 # Indexing check
 
-Use the See Visibility Search Console tools. Arguments: $ARGUMENTS.
+Use the Search Console MCP tools. Arguments: $ARGUMENTS.
 
 - **A single URL** was given: `inspect_url` and explain the verdict in plain words: indexed or not, why, last crawl, Google's canonical vs the declared one, robots and sitemap status, and the fix.
 - **A site**: `get_indexing_issues` (limit 200). Group pages by reason and prioritise reasons that hit pages with past clicks (check with `get_top_pages` and `page_contains` when unsure).
@@ -19,4 +19,4 @@ Fixes by reason:
 - *Not found (404)* / *Soft 404*: redirect to the closest live page or restore; remove from the sitemap.
 - *Page with redirect*: update internal links and the sitemap to the final URL.
 
-Report: indexed vs not indexed with the trend, a table of reasons (pages, share, fix), the ten most important affected URLs, and a short checklist. Mention that the data comes from See Visibility's daily URL Inspection checks, so very new pages may not be inspected yet.
+Report: indexed vs not indexed with the trend, a table of reasons (pages, share, fix), the ten most important affected URLs, and a short checklist. Mention that the data comes from Search Console MCP's daily URL Inspection checks, so very new pages may not be inspected yet.

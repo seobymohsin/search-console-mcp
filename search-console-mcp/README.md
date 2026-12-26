@@ -50,3 +50,5 @@ Then run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:search-console
 ## Privacy
 
 The connector is read-only. It only reads the sites in your See Visibility account, through the Google account you linked there. Remove access any time by disconnecting the connector in your AI app.
+
+[Privacy policy](https://seevisibility.com/privacy) · [Terms of service](https://seevisibility.com/terms) · Support: support@seevisibility.com

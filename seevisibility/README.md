@@ -1,4 +1,4 @@
-# Search Console MCP by See Visibility
+# Free Google Search Console MCP by See Visibility
 
 Your Google Search Console data inside Claude, free with a See Visibility account.
 

@@ -1,7 +1,7 @@
 {
   "name": "seevisibility",
   "displayName": "Search Console MCP by See Visibility",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Free Google Search Console MCP (GSC MCP) for Claude: top queries and pages, pages losing clicks, quick wins, AI Overview and AI Mode clicks, indexing issues and ready-made SEO reports. Needs a free See Visibility account.",
   "author": {
     "name": "See Visibility",
@@ -10,10 +10,9 @@
   "homepage": "https://seevisibility.com",
   "repository": "https://github.com/seobymohsin/search-console-mcp",
   "keywords": ["google-search-console-mcp", "search-console-mcp", "gsc-mcp", "google-search-console", "mcp", "seo", "ai-overviews", "ai-mode", "claude-code"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "supportUrl": "https://seevisibility.com",
   "privacyPolicyUrl": "https://seevisibility.com/privacy",
-  "termsOfServiceUrl": "https://seevisibility.com/terms",
-  "network": { "hosts": ["mcp.seevisibility.com"] }
+  "termsOfServiceUrl": "https://seevisibility.com/terms"
 }

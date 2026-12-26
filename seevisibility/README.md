@@ -1,4 +1,4 @@
-# See Visibility: Search Console plugin for Claude
+# Search Console MCP by See Visibility
 
 Your Google Search Console data inside Claude, free with a See Visibility account.
 
@@ -37,7 +37,7 @@ Your Google Search Console data inside Claude, free with a See Visibility accoun
 **Claude Code**
 
 ```
-claude plugin marketplace add seobymohsin/claude-plugins
+claude plugin marketplace add seobymohsin/search-console-mcp
 claude plugin install seevisibility@seevisibility
 ```
 

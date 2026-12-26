@@ -1,6 +1,6 @@
 # Free Google Search Console MCP Server for Claude, Claude Code and ChatGPT
 
-**Search Console MCP** connects your Google Search Console (GSC)
+**Search Console MCP by See Visibility** connects your Google Search Console (GSC)
 data to your AI assistant. Ask a plain question such as "which pages lost traffic this month?" and get an answer
 from your own clicks, impressions, positions and indexing data.
 
@@ -25,10 +25,10 @@ search performance, so you no longer export spreadsheets and paste them into a c
 
 ```
 claude plugin marketplace add seobymohsin/search-console-mcp
-claude plugin install search-console-mcp@search-console-mcp
+claude plugin install search-console-mcp-by-seevisibility@search-console-mcp
 ```
 
-Run `/mcp`, pick `plugin:search-console-mcp:search-console`, sign in, then type `/search-console`.
+Run `/mcp`, pick `plugin:search-console-mcp-by-seevisibility:search-console`, sign in, then type `/search-console`.
 
 ### Claude Code, MCP server only
 

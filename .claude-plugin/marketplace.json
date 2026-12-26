@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "search-console-mcp",
+      "name": "search-console-mcp-by-seevisibility",
       "source": "./search-console-mcp",
       "description": "Free Google Search Console MCP with SEO audit, traffic drop, quick wins, AI Overviews and indexing skills.",
       "category": "marketing"
